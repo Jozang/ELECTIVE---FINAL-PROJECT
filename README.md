@@ -26,6 +26,3 @@ This project is a 3D Interactive Virtual Library created using Blender 5.3.0. It
 ## Requirements
 - Blender 5.3.0
 - Desktop or laptop computer
-
-## Developer
-Matiga, Jozavel B.
