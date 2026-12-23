@@ -22,7 +22,3 @@ This project is a 3D Interactive Virtual Library created using Blender 5.3.0. It
 3. Open the **Library** tab.
 4. Click **START WALKING**.
 5. Follow the on-screen instructions to explore and interact with the virtual library.
-
-## Requirements
-- Blender 5.3.0
-- Desktop or laptop computer
