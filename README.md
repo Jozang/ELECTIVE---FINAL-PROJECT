@@ -22,9 +22,10 @@ Users can walk around the library, choose Computer Science books, find books on 
 ## How to Use the Virtual Library
 1. Go to the 3D Viewport.
 2. Press `N` if the sidebar is not showing.
-3. Click the **Library** tab.
-4. Click **START WALKING**.
-5. Follow the instructions on the screen to explore the library and use its features.
+3. Go to Scripting and run the code
+4. Click the **Library** tab.
+5. Click **START WALKING**.
+6. Follow the instructions on the screen to explore the library and use its features.
 
 ## Note
 This project is made and run only in Blender 5.3.0. The Python code is already inside Blender. It does not use HTML, CSS, JavaScript, or VS Code.
